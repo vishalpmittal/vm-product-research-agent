@@ -1,0 +1,7 @@
+.DS_Store
+
+# Ignore all generated output files
+output/*
+
+# Keep the sample output as a reference
+!output/sample-output.md
